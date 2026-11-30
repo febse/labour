@@ -12,6 +12,7 @@ book:
   chapters:
     - index.qmd
     # - notebooks/regression_short_intro.ipynb
+    - 03-01-Labour-Demand.ipynb
     - 02-01-Labour-Supply-Exercises.ipynb
     - 03-01-Labour-Demand-Exercises.ipynb
     # - 02-02-Labour-Supply-Problems.ipynb
