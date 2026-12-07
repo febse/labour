@@ -1,5 +1,9 @@
 # Видео {#sec-videos .unnumbered}
 
+## Производствена функция
+
+{{< cfvideo production-function-linear title="Линейна производствена функция" >}}
+
 ## Cobb-Douglas Utility
 
 {{< video figures/02-supply/CobbDouglasUtility.mp4 >}}

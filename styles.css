@@ -1,0 +1,11 @@
+/* KaTeX's fonts have no Cyrillic glyphs, so \text{Приходи} fell back to a
+   system font that looks much larger than the math around it. CMU Serif is the
+   Computer Modern design KaTeX uses, with Cyrillic: Latin letters keep
+   KaTeX_Main, Cyrillic letters come from CMU Serif at the same size. */
+@import url("https://cdn.jsdelivr.net/gh/bitmaks/cm-web-fonts@latest/font/Serif/cmun-serif.css");
+
+.katex .text,
+.katex .mathrm,
+.katex .textrm {
+  font-family: KaTeX_Main, "Computer Modern Serif", "CMU Serif", serif;
+}
