@@ -1,0 +1,13 @@
+/* Words inside formulas (\text{Приходи}, \mathrm{...}) use the page's body font
+   (Cosmo: Source Sans Pro, which has Cyrillic) instead of KaTeX's fonts, which
+   have no Cyrillic and fell back to a larger system serif. */
+.katex .text,
+.katex .mathrm,
+.katex .textrm {
+  font-family: var(--bs-body-font-family);
+}
+
+/* KaTeX draws math at 1.21x the body text; 1.1x sits better next to the prose. */
+.katex {
+  font-size: 1.1em;
+}

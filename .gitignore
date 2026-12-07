@@ -60,3 +60,6 @@ homework-grades-1717419263.csv
 
 **/*.quarto_ipynb
 media/
+
+# Quarto extensions: installed from quarto-extensions.txt
+_extensions/

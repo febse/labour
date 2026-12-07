@@ -1,6 +1,9 @@
 project:
   type: book
   output-dir: _site
+  resources:
+    - posters/*.jpg
+    - posters/*.svg
 
 execute: 
   enabled: false
@@ -22,9 +25,18 @@ book:
 
 bibliography: references.bib
 
+# cfvideo extension (_extensions/cfvideo): Manim videos served by the Cloudflare Worker.
+# {{< cfvideo <id> >}} and ![caption](<id>.mp4) become this URL with {id} filled in.
+filters:
+  - cfvideo
+videos-url: "https://manim-videos.manim-videos.workers.dev/videos/labour/{id}-bg.mp4"
+videos-poster-dir: "posters"                # posters/<id>.jpg, if present
+videos-poster-default: "posters/default.svg" # used when a video has no poster
+
 format:
   html:
     theme: cosmo
+    css: styles.css
     html-math-method: katex
     code-fold: true
     code-summary: "Код"
