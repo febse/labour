@@ -1,0 +1,4 @@
+# Quarto extensions this site depends on, one `quarto add` target per line.
+# Install or update locally:  grep -v '^#' quarto-extensions.txt | xargs -n1 quarto add --no-prompt
+# The publish workflow installs them the same way; _extensions/ is not committed.
+boyko/quarto-cfvideo@v1.0.0
