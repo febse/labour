@@ -7,6 +7,7 @@ project:
 
 execute: 
   enabled: false
+  echo: false
 
 book:
   title: "Labour Economics 2026"
@@ -16,11 +17,11 @@ book:
     - index.qmd
     # - notebooks/regression_short_intro.ipynb
     - 03-01-Labour-Demand.ipynb
-    - 03-02-Labour-Demand-Capital.ipynb
+    # - 03-02-Labour-Demand-Capital.ipynb
     - 02-01-Labour-Supply-Exercises.ipynb
     - 03-01-Labour-Demand-Exercises.ipynb
     # - 02-02-Labour-Supply-Problems.ipynb
-    - videos.qmd
+    # - videos.qmd
     - references.qmd
 
 bibliography: references.bib
