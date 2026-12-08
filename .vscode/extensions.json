@@ -4,6 +4,8 @@
         "REditorSupport.r",
         "RDebugger.r-debugger",
         "Mikhail-Arkhipov.r",
-        "mechatroner.rainbow-csv"
+        "mechatroner.rainbow-csv",
+        "streetsidesoftware.code-spell-checker",
+        "streetsidesoftware.code-spell-checker-bulgarian"
     ]
 }

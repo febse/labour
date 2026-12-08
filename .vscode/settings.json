@@ -3,6 +3,13 @@
         "*.md": "default",
         "*.qmd": "default"
     },
+    "cSpell.language": "en,bg",
+    "cSpell.enabledFileTypes": {
+        "markdown": true,
+        "quarto": true,
+        "jupyter": true,
+        "yaml": true
+    },
     "cSpell.words": [
         "Amarov",
         "ANOVA",
